@@ -1,0 +1,6 @@
+{
+  "name": "NepaEats",
+  "description": "AI-powered nutrition scanner, recipe studio, and 7-day meal planner.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
